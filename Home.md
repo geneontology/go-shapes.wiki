@@ -10,3 +10,7 @@ Here are examples of parts of the schema
 
  * each instance should generally have a single rdf:type assertion
  * A cell component should have at most one part_of assertion, to a cell (and the cell to zero or one gross anatomical structures; and that to zero or one organisms; and when we extend noctua, to populations...)
+
+Examples of Shex in related projects
+ * [Shex in Biolink](https://github.com/biolink/biolink-model/blob/master/biolink-model.shex) 
+
