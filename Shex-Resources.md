@@ -4,3 +4,7 @@ Online shex validation testers:
 
 Visualizers
 * http://rdfshape.weso.es/schemaInfo 
+
+Documentation
+* Pre-release (aka most current) documentation..  https://rawgit.com/shexSpec/primer/extends/index.html 
+* Shex book chapter on validating RDF https://book.validatingrdf.com/bookHtml010.html 
